@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+rank-bm25
+sentence-transformers
+faiss-cpu
+numpy
+openai
